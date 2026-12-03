@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .background{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .container{
+            width: 250px;
+            border: 2px solid black;
+            background-color: #d3d3d3;
+            padding: 30px 15px 15px;
+            text-align: left;
+            position: relative;
+        }
+        .menu-header {
+            position: absolute;
+            top: 0;
+            right: 0;  /* Right side chipkaya */
+            padding: 5px 10px;
+            font-weight: bold;
+            border-left: 2px solid black;
+            border-bottom: 2px solid black;
+            /* border: black solid black;  */
+            background-color: white;
+        }
+        .chicken { background-color: #f4a5a5; }
+        .beef { background-color: #c0392b; color: white; }
+        .sushi { background-color: #f7e6a5; }
+    </style>
+</head>
+<body>
+
+    <h2>Our Menu</h2>
+    
+    <div class="background">
+        
+        <div class="container">
+            <div class="menu-header chicken">Chicken</div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua...</p>
+        </div>
+        <!-- ===============2============= -->
+        <div class="container">
+            <div class="menu-header beef">Beef</div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua...</p>
+        </div>
+
+        <!-- ===================3================== -->
+        <div class="container">
+            <div class="menu-header sushi">Sushi</div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua...</p>
+        </div>
+    </div>
+
+</body>
+</html>
