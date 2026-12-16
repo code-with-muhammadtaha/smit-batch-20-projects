@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Entry Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 400px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+        label, input, select {
+            display: block;
+            margin-bottom: 10px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <h2>Data Entry Form</h2>
+    <form>
+        <label for="name">Enter Name:</label>
+        <input type="text" id="name" name="name" required>
+        
+        <label for="cnic">Enter CNIC:</label>
+        <input type="text" id="cnic" name="cnic" required>
+        
+        <label for="email">Enter Email:</label>
+        <input type="email" id="email" name="email" required>
+        
+        <label>Choose 1 Course:</label>
+        <input type="radio" id="option1" name="choice" value="Option 1"> <label for="option1">Web Development</label>
+        <input type="radio" id="option2" name="choice" value="Option 2"> <label for="option2">App Development</label>
+        <input type="radio" id="option3" name="choice" value="Option 3"> <label for="option3">E-Commerce</label>
+        <input type="radio" id="option4" name="choice" value="Option 4"> <label for="option4">Digital Marketing</label>
+        
+        <label for="dropdown">Select from List:</label>
+        <select id="dropdown" name="dropdown">
+            <option value="List 1">List 1</option>
+            <option value="List 2">List 2</option>
+            <option value="List 3">List 3</option>
+            <option value="List 4">List 4</option>
+        </select>
+        
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
